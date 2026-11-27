@@ -88,7 +88,7 @@ The pages use PHP includes and therefore need to be served through Apache/PHP; o
 ├── scss/                   Project stylesheets and compiled main.css
 ├── webfonts/               Font files
 ├── *.php                   Top-level page entry points
-├── LICENSE.md              Project copyright and usage terms
+├── LICENSE                 View-only license (Polish and English)
 └── README.md
 ```
 
@@ -394,10 +394,8 @@ The starting view of the table pages can be set with `?mode=important` (default)
 
 ## Third-party materials
 
-The project's custom license applies to original project materials owned by the project copyright holder. It does not replace or override licenses for third-party libraries, fonts, or other materials included in the repository. Review and comply with the applicable license terms for those materials before using them.
+Third-party libraries, fonts, and other materials bundled in the repository's `css/`, `js/`, and `webfonts/` directories are not covered by the project license. They remain subject to their own license terms.
 
-## Copyright and license
+## License
 
-Original project code and materials are protected by copyright and are **not** released under an open-source or Creative Commons license. All rights are reserved by the project copyright holder. Copying, redistribution, modification, publication, and sublicensing require prior written permission. **Commercial use is prohibited in all cases under these terms.**
-
-See [LICENSE.md](./LICENSE.md) for the full terms. The license does not grant ownership of or rights to third-party materials bundled with the project.
+**View only. All rights reserved.** This repository is public so the project can be reviewed as part of a portfolio. It is not open source. Copying, reproducing, distributing, modifying, deploying or using the code, design or content in any other project, including for AI training, is prohibited without prior written permission. The Dreamtex name, logo and other brand assets belong to **Dreamtex Sp. z o.o.** See [LICENSE](LICENSE) for the full terms.
